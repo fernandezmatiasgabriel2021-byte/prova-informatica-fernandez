@@ -1,8 +1,8 @@
 # Datos del estudiante
 
 - **Apellido y nombre:**
-- GALVAN, HUGO
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- fernandez gabriel
+- **Tecnicatura:** (Administración de Empresas)
+- **Cohorte / turno:intensivo**
+- **Fecha:2 de diciembre**
 - **Consigna que desarrollo:** `consignas/` + nombre del archivo
